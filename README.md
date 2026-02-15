@@ -1,0 +1,1 @@
+PulseQueue is a comprehensive microservices-based Emergency Room (ER) management system designed to handle patient triage, resource allocation, and automated notifications. The system is built using Spring Boot 3 and Java 17, ensuring a modular architecture where different services handle specific hospital operations independently.
